@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Tic-Tac Toe</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <div class="game-container">
+        <div class="controls">
+            <div class="control-group">
+                <label for="gameMarks">Your Mark</label>
+                <select id="gameMarks">
+                    <option value="X">X</option>
+                    <option value="O">O</option>
+                </select>
+            </div>
+
+            <div class="control-group">
+                <label for="mode">Difficulty</label>
+                <select id="mode">
+                    <option value="easy">Easy</option>
+                    <option value="medium">Medium</option>
+                    <option value="hard">Hard (Minimax)</option>
+                </select>
+            </div>
+        </div>
+
+        <div id="status">Choose your options and click a cell to start!</div>
+
+        <div class="board"></div>
+
+        <button class="play-again">Play Again</button>
+
+        <div class="stats">
+            <div class="stat">
+                <div class="stat-label">Wins</div>
+                <div class="stat-value" id="wins">0</div>
+            </div>
+            <div class="stat">
+                <div class="stat-label">Losses</div>
+                <div class="stat-value" id="losses">0</div>
+            </div>
+            <div class="stat">
+                <div class="stat-label">Draws</div>
+                <div class="stat-value" id="draws">0</div>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="logic.js"></script>
+</body>
+
+</html>
